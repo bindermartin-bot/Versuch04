@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="177.38889pt" height="34.305555pt" viewBox="0 0 177.38889 34.305555">
+<g enable-background="new">
+<clipPath id="cp0">
+<path transform="matrix(.27777777,0,0,-.27777777,0,34.305555)" d="M 8.39844 10 L 628.0784 10 L 628.0784 115.605 L 8.39844 115.605 Z "/>
+</clipPath>
+<g clip-path="url(#cp0)">
+<clipPath id="cp1">
+<path transform="matrix(.27777777,0,0,-.27777777,0,34.305555)" d="M -6.54297 -4.94531 L 672.906 -4.94531 L 672.906 140.512 L -6.54297 140.512 L -6.54297 -4.94531 Z "/>
+</clipPath>
+<g clip-path="url(#cp1)">
+<path transform="matrix(.27777777,0,0,-.27777777,0,34.305555)" d="M 0 0 L 672.906 0 L 672.906 140.512 L 0 140.512 Z " fill="#c0c0c0"/>
+</g>
+</g>
+<clipPath id="cp2">
+<path transform="matrix(.27777777,0,0,-.27777777,0,34.305555)" d="M 8.39844 10 L 628.0784 10 L 628.0784 115.605 L 8.39844 115.605 Z "/>
+</clipPath>
+<g clip-path="url(#cp2)">
+<path transform="matrix(.27777777,0,0,-.27777777,0,34.305555)" stroke-width="5.97758" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M 49.2461 78.7422 L 128.949 78.7422 L 128.949 94.6836 L 49.2461 94.6836 L 49.2461 78.7422 Z "/>
+<path transform="matrix(.27777777,0,0,-.27777777,0,34.305555)" stroke-width="5.97758" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M 57.2188 78.7422 L 65.1875 18.9648 L 113.008 18.9648 L 120.977 78.7422 "/>
+<path transform="matrix(.27777777,0,0,-.27777777,0,34.305555)" stroke-width="5.97758" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M 81.1289 94.6836 L 81.1289 94.6836 C 81.1289 99.082 84.6992 102.652 89.0977 102.652 C 93.4961 102.652 97.0664 99.082 97.0664 94.6836 "/>
+<path transform="matrix(.27777777,0,0,-.27777777,0,34.305555)" stroke-width="5.97758" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M 89.0977 30.9219 L 89.0977 67.5859 "/>
+<path transform="matrix(.27777777,0,0,-.27777777,0,34.305555)" stroke-width="5.97758" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M 77.1406 30.9219 L 73.1563 67.5859 "/>
+<path transform="matrix(.27777777,0,0,-.27777777,0,34.305555)" stroke-width="5.97758" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M 101.051 30.9219 L 105.039 67.5859 "/>
+</g>
+</g>
+</svg>

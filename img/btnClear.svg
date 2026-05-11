@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="50.083333pt" height="34.305555pt" viewBox="0 0 50.083333 34.305555">
+<g enable-background="new">
+<clipPath id="cp0">
+<path transform="matrix(.27777777,0,0,-.27777777,0,34.305555)" d="M 8.39844 10 L 169.79344 10 L 169.79344 115.605 L 8.39844 115.605 Z "/>
+</clipPath>
+<g clip-path="url(#cp0)">
+<clipPath id="cp1">
+<path transform="matrix(.27777777,0,0,-.27777777,0,34.305555)" d="M -6.54297 -4.94531 L 174.777 -4.94531 L 174.777 140.512 L -6.54297 140.512 L -6.54297 -4.94531 Z "/>
+</clipPath>
+<g clip-path="url(#cp1)">
+<path transform="matrix(.27777777,0,0,-.27777777,0,34.305555)" d="M 0 0 L 174.777 0 L 174.777 140.512 L 0 140.512 Z " fill="#c0c0c0"/>
+</g>
+</g>
+<clipPath id="cp2">
+<path transform="matrix(.27777777,0,0,-.27777777,0,34.305555)" d="M 8.39844 10 L 169.79344 10 L 169.79344 115.605 L 8.39844 115.605 Z "/>
+</clipPath>
+<g clip-path="url(#cp2)">
+<path transform="matrix(.27777777,0,0,-.27777777,0,34.305555)" d="M 77.4766 89.4219 L 77.4766 89.4219 C 82.2461 93.7305 88.1875 96.5352 94.5469 97.4688 L 90.3594 91.668 L 92.7305 85.2461 C 88.4883 87.9844 83.543 89.4453 78.4961 89.4453 C 78.1563 89.4453 77.8125 89.4336 77.4766 89.4219 "/>
+<path transform="matrix(.27777777,0,0,-.27777777,0,34.305555)" stroke-width="2.98879" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#000000" d="M 77.4766 89.4219 L 77.4766 89.4219 C 82.2461 93.7305 88.1875 96.5352 94.5469 97.4688 L 90.3594 91.668 L 92.7305 85.2461 C 88.4883 87.9844 83.543 89.4453 78.4961 89.4453 C 78.1563 89.4453 77.8125 89.4336 77.4766 89.4219 Z "/>
+<path transform="matrix(.27777777,0,0,-.27777777,0,34.305555)" d="M 92.0508 91.5508 L 94.0703 94.3164 L 93.1953 88.4023 L 92.0508 91.5508 Z "/>
+<path transform="matrix(.27777777,0,0,-.27777777,0,34.305555)" stroke-width="5.97758" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#000000" d="M 63.7969 78.5234 L 63.7969 78.5234 C 60.1641 73.332 58.2148 67.1445 58.2148 60.8086 C 58.2148 43.7539 72.043 29.9258 89.0977 29.9258 C 106.152 29.9258 119.98 43.7539 119.98 60.8086 C 119.98 76.1406 108.727 89.1602 93.5547 91.3711 "/>
+</g>
+</g>
+</svg>

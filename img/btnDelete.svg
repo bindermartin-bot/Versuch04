@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="177.38889pt" height="34.305555pt" viewBox="0 0 177.38889 34.305555">
+<g enable-background="new">
+<clipPath id="cp0">
+<path transform="matrix(.27777777,0,0,-.27777777,0,34.305555)" d="M 8.39844 10 L 628.0784 10 L 628.0784 115.605 L 8.39844 115.605 Z "/>
+</clipPath>
+<g clip-path="url(#cp0)">
+<clipPath id="cp1">
+<path transform="matrix(.27777777,0,0,-.27777777,0,34.305555)" d="M -11.5234 -4.94531 L 827.328 -4.94531 L 827.328 140.512 L -11.5234 140.512 L -11.5234 -4.94531 Z "/>
+</clipPath>
+<g clip-path="url(#cp1)">
+<path transform="matrix(.27777777,0,0,-.27777777,0,34.305555)" d="M 0 0 L 827.328 0 L 827.328 140.512 L 0 140.512 Z " fill="#c0c0c0"/>
+</g>
+</g>
+<clipPath id="cp2">
+<path transform="matrix(.27777777,0,0,-.27777777,0,34.305555)" d="M 8.39844 10 L 628.0784 10 L 628.0784 115.605 L 8.39844 115.605 Z "/>
+</clipPath>
+<g clip-path="url(#cp2)">
+<path transform="matrix(.27777777,0,0,-.27777777,0,34.305555)" stroke-width="5.97758" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#000000" d="M 48.75 45.8672 L 62.7656 31.8477 C 64.6328 29.9805 67.1719 28.9297 69.8125 28.9297 L 123.469 28.9297 C 128.969 28.9297 133.43 33.3906 133.43 38.8906 L 133.43 86.7109 C 133.43 92.2109 128.969 96.6758 123.469 96.6758 L 69.8125 96.6758 C 67.1719 96.6758 64.6328 95.625 62.7656 93.7578 L 38.8555 69.8477 C 34.9688 65.957 34.9688 59.6445 38.8555 55.7578 L 48.75 45.8672 Z "/>
+<path transform="matrix(.27777777,0,0,-.27777777,0,34.305555)" stroke-width="5.97758" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#000000" d="M 120.691 83.9375 L 78.4258 41.668 "/>
+<path transform="matrix(.27777777,0,0,-.27777777,0,34.305555)" stroke-width="5.97758" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#000000" d="M 120.691 41.668 L 78.4258 83.9375 "/>
+</g>
+</g>
+</svg>
